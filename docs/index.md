@@ -1,2 +1,2 @@
-# The Raisin Programming Language
-![image of bridge](bridge.svg)
+# <img src="bridge.svg" width="40"> The Raisin Programming Language
+
